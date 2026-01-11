@@ -21,10 +21,8 @@
 	<categories_o>	<item>	<key>entertainment</key>
 	<value_smv>Entertainment</value_smv>
 	</item></categories_o>
-	<segments_o>	<item>	<key>male</key>
-	<value_smv>Male</value_smv>
-	</item>	<item>	<key>female</key>
-	<value_smv>Female</value_smv>
+	<segments_o>	<item>	<key>guy</key>
+	<value_smv>Guy</value_smv>
 	</item></segments_o>
 	<featured_b>true</featured_b>
 	<summary_t>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Etiam a elit justo. Morbi sagittis pulvinar tristique. Aenean pharetra risus a libero faucibus, iaculis porta mi ornare.</summary_t>
@@ -32,8 +30,8 @@
 	<date_dt>2021-03-04T17:00:00.000Z</date_dt>
 	<createdDate>2017-03-15T0:3:41.000Z</createdDate>
 	<createdDate_dt>2017-03-15T0:3:41.000Z</createdDate_dt>
-	<lastModifiedDate>2026-01-11T08:27:24.548Z</lastModifiedDate>
-	<lastModifiedDate_dt>2026-01-11T08:27:24.548Z</lastModifiedDate_dt>
+	<lastModifiedDate>2026-01-11T22:10:43.558Z</lastModifiedDate>
+	<lastModifiedDate_dt>2026-01-11T22:10:43.558Z</lastModifiedDate_dt>
 	<disabled>false</disabled>
 	<header_o item-list="true"/>
 	<left_rail_o item-list="true"/>
