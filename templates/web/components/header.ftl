@@ -14,7 +14,7 @@
     <#else>
       <#assign name = "stranger" />
     </#if>
-    Howdy, ${name}
+    Howdy, ${name} - ${profile.attributes}
   </a>
   <@crafter.renderComponentCollection $field="socialMediaWidget_o" />
 </@crafter.header>
