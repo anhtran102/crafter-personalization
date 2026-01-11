@@ -172,12 +172,12 @@
 											<defaultValue>anonymous</defaultValue>
 											<values>
 												<value>
-													<label>Guy</label>
-													<value>guy</value>
+													<label>Male</label>
+													<value>male</value>
 												</value>
 												<value>
-													<label>Gal</label>
-													<value>gal</value>
+													<label>Female</label>
+													<value>female</value>
 												</value>
 												<value>
 													<label>Anonymous</label>
