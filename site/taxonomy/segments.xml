@@ -6,16 +6,16 @@
 	<merge-strategy>inherit-levels</merge-strategy>
 	<objectGroupId>8686</objectGroupId>
 	<objectId>868672ef-1b5e-7846-5c25-ac2929d2ff6e</objectId>
-	<items item-list="true">	<item>	<key>male</key>
-	<value>Male</value>
-	</item>	<item>	<key>female</key>
-	<value>Female</value>
+	<items item-list="true">	<item>	<key>guy</key>
+	<value>Guy</value>
+	</item>	<item>	<key>gal</key>
+	<value>Gal</value>
 	</item></items>
 	<file-name>segments.xml</file-name>
 	<folder-name/>
 	<internal-name>Segments</internal-name>
 	<createdDate>2017-05-12T4:59:10.000Z</createdDate>
 	<createdDate_dt>2017-05-12T4:59:10.000Z</createdDate_dt>
-	<lastModifiedDate>2026-01-11T08:26:28.718Z</lastModifiedDate>
-	<lastModifiedDate_dt>2026-01-11T08:26:28.718Z</lastModifiedDate_dt>
+	<lastModifiedDate>2026-01-11T22:09:31.665Z</lastModifiedDate>
+	<lastModifiedDate_dt>2026-01-11T22:09:31.665Z</lastModifiedDate_dt>
 </component>
